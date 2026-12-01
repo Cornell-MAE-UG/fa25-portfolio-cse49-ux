@@ -8,3 +8,4 @@ technologies: []
 ---
 
 ## Discussion
+**Problem:** We are dissecting a lawn trimmer.

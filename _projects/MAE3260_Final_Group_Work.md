@@ -2,7 +2,7 @@
 layout: project
 title: "MAE3260_Final_Group_Work"
 description: "MAE 3260 final group work"
-image: /assets/images/crosssection.png
+image: /assets/images/CUAir.png
 imagealt: "MAE3260 final group work"
 technologies: []
 ---

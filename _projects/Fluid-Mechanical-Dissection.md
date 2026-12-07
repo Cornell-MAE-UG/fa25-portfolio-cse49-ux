@@ -23,4 +23,11 @@ In MAE 3270, we were tasks with dissecting a fluid mechanical machine and creati
   allowfullscreen>
 </iframe>
 
-Dissection Video Link:
+<iframe
+  src="https://www.youtube.com/embed/4IgqqM_ml7s"
+  title="Dissection Video"
+  style="width: 100%; aspect-ratio: 16 / 9; border: 0;"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  referrerpolicy="strict-origin-when-cross-origin"
+  allowfullscreen>
+</iframe>

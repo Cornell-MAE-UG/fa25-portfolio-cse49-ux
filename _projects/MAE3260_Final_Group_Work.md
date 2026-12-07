@@ -155,7 +155,7 @@ PID controller, and electromagnet current to regulate the payload's
 descent velocity.
 </p>
 
-[Download our final group report]({{ "/assets/MAE3260_FinalGroupWork_Group13 (1).pdf" | relative_url }}) in PDF format.
+<a href="{{ '/assets/MAE3260_FinalGroupWork_Group13.pdf' | relative_url }}" download>Download our final group report</a> in PDF format.
 
 <h3>System Block Diagram</h3>
 

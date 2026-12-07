@@ -16,7 +16,7 @@ In MAE 3270, we were tasks with dissecting a fluid mechanical machine and creati
 
 {% if page.youtube_id_1 != "" %}
 <iframe
-  src="youtube.com/watch?app=desktop&v=0DgDw1A1JnY&themeRefresh=1/{{ page.youtube_id_1 }}"
+  src="https://www.youtube.com/watch?app=desktop&v=0DgDw1A1JnY/{{ page.youtube_id_1 }}"
   title="FMD teardown video"
   style="width: 100%; aspect-ratio: 16 / 9; border: 0;"
   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"

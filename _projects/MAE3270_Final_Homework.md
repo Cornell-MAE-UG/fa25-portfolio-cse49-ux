@@ -13,12 +13,7 @@ technologies: []
 <p>
 The objective of this project was to design a non-ratcheting,
 3/8-inch drive horizontally indicating torque wrench rated
-for 600 in-lbf. The design uses elastic deformation of the
-handle to indicate the applied torque.
-</p>
-
-<p>
-The primary design objective was to maximize handle
+for 600 in-lbf. The primary design objective was to maximize handle
 deflection at the rated torque while maintaining sufficient
 strength, fracture resistance, and fatigue life.
 Analytical calculations were used to select the material
@@ -78,10 +73,8 @@ opposite end.
 </table>
 
 <p>
-The baseline design did not satisfy the required
-deflection or fracture safety factor. Although the
-strength and fatigue requirements were satisfied,
-the design required changes to its material and geometry.
+While the baseline design satisfied the strength and fatigue requirements, it did not satisfy 
+the required deflection or fracture safety.
 </p>
 
 <h3>Baseline CAD and ANSYS Analysis</h3>
@@ -133,8 +126,7 @@ geometry, boundary conditions, and load application.
 </p>
 
 <p>
-[ADD YOUR SPECIFIC OBSERVATIONS ABOUT THE DIFFERENCES
-BETWEEN YOUR BASELINE HAND CALCULATIONS AND ANSYS RESULTS.]
+The maximum normal stress has about a 7% difference while the deflection has about an 11% percentage difference. Overall, the analytical and ANSYS measurements were pretty similar and any errors can be explained by the beam assumptions.
 </p>
 </section>
 
@@ -170,13 +162,6 @@ requirement without excessive material.
 <tr><td>Density</td><td>0.101 lb/in³</td></tr>
 <tr><td>Material cost</td><td>$2.57/lb</td></tr>
 </table>
-
-<p class="note">
-Material properties are the values used in the analytical
-design model. Verify their applicability, especially
-fatigue strength and fracture toughness, against the
-specific material condition and orientation in Granta.
-</p>
 </section>
 
 <!-- 4. FINAL DESIGN -->
@@ -193,31 +178,15 @@ cross section and 7075-T6 aluminum.
 
 <h3>Final Design Dimensions</h3>
 
-<div class="metrics">
-    <div class="metric">
-        <strong>19 in</strong>
-        <span>Effective length</span>
-    </div>
-    <div class="metric">
-        <strong>0.60 in</strong>
-        <span>Cross-section width</span>
-    </div>
-    <div class="metric">
-        <strong>0.50 in</strong>
-        <span>Bending depth</span>
-    </div>
-    <div class="metric">
-        <strong>600</strong>
-        <span>Rated torque (in-lbf)</span>
-    </div>
-</div>
-
+<table>
+<tr><th>Parameter</th><th>Value</th></tr>
+<tr><td>Material</td><td>7075-T6</td></tr>
+<tr><td>Effective length</td><td>19 in</td></tr>
+<tr><td>Width</td><td>0.6 in</td></tr>
+<tr><td>Thickness</td><td>0.50 in</td></tr>
+<tr><td>Young's modulus</td><td>10.5 Msi</td></tr>
+</table>
 <h3>CAD Model</h3>
-
-<div class="image-placeholder">
-    [INSERT FINAL CAD ISOMETRIC VIEW]
-    <br>Final torque wrench assembly
-</div>
 
 <div class="image-placeholder">
     <img src="{{ '/assets/images/Wrench2.png' | relative_url }}" alt="Final torque wrench CAD model" style="max-width:100%; height:auto;">
@@ -325,10 +294,6 @@ a rectangular cross section.
 
 <p>
 The analytical design satisfies all four requirements.
-The fatigue safety factor is relatively close to the
-minimum allowable value, making fatigue performance
-particularly important during FEM validation and any
-subsequent design modifications.
 </p>
 
 </section>
@@ -337,12 +302,6 @@ subsequent design modifications.
 
 <section>
 <h2>05 | Finite Element Analysis</h2>
-
-<p>
-The redesigned CAD geometry was imported into ANSYS
-Mechanical for structural validation. A static structural
-analysis was performed using the rated torque condition.
-</p>
 
 <h3>Loading and Boundary Conditions</h3>
 
@@ -372,12 +331,6 @@ by an equivalent lateral force:
     <img src="{{ '/assets/images/WrenchNormPath.png' | relative_url }}" alt="Normal stress distribution along a selected path on the wrench handle" style="max-width:100%; height:auto;">
     <br>Normal stress along the selected handle path
 </div>
-
-<p>
-The maximum normal stress was evaluated throughout the
-model, including geometric transitions and the drive
-connection.
-</p>
 
 <p>
 ANSYS maximum normal stress: <strong>32.93 ksi</strong>
@@ -442,8 +395,7 @@ the magnitude of the displacement vector.
 </p>
 
 <p>
-[ADD YOUR ACTUAL COMPARISON AND EXPLAIN WHETHER THE
-FINAL FEM MODEL SATISFIES THE DESIGN REQUIREMENTS.]
+As extimated in the analytical calculations, the redesigned wrench passes all four requirements. There is a significant different of the maximum normal stress at 33%; however, the safety factors are still high enough that it wil pass. This error could have been reduced by refining the mesh to sizes smaller than 0.04in. The deformation had negligable difference of less than one percent, validating the analytical calculations.
 </p>
 </section>
 
@@ -488,10 +440,7 @@ manufacturing costs, or assembly hardware.
 <h3>1. Additional Design Considerations</h3>
 
 <p>
-A commercial torque wrench would require consideration
-of manufacturing cost, material waste, corrosion
-protection, long-term durability, calibration accuracy,
-and user safety. The design would also need to account
+In reality, manufacturing cost, material waste, corrosion protection, and long-term durability would be considered. The design would also need to account
 for ergonomics, grip comfort, readability of the
 indicator, and resistance to accidental overload.
 Manufacturing tolerances and quality control would be
@@ -519,8 +468,7 @@ material datasheets, technical publications, and
 consultation with experienced design and manufacturing
 engineers. Prototype testing and collaboration with
 manufacturing specialists would also provide practical
-knowledge that cannot be fully captured through
-analytical calculations alone.
+knowledge.
 </p>
 
 <h3>4. Importance of Lifelong Learning</h3>
@@ -538,34 +486,3 @@ development of analytical and manufacturing skills.
 </p>
 
 </section>
-
-<!-- CONCLUSION -->
-
-<section>
-<h2>08 | Conclusion</h2>
-
-<p>
-The torque wrench design was developed through analytical
-beam calculations, material selection, and finite element
-validation. 7075-T6 aluminum was selected to balance
-strength, weight, and elastic deflection.
-</p>
-
-<p>
-The final analytical design uses a 19-inch effective
-length and a 0.6 × 0.5-inch rectangular cross section.
-The hand calculations predict 1.101 inches of
-load-point deflection and satisfy the required static,
-fracture, and fatigue safety factors.
-</p>
-
-<p>
-The final ANSYS results will be used to evaluate the
-performance of the actual geometry and identify
-differences between the simplified analytical model
-and the finite element model.
-</p>
-
-</section>
-
-</div>

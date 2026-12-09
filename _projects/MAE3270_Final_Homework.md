@@ -356,19 +356,19 @@ by an equivalent lateral force:
     F = T/L = 600/19 = 31.58 lbf
 </div>
 
-<div class="image-placeholder">
+<div style="text-align: center;">
     <img src="{{ '/assets/images/WrenchForces.png' | relative_url }}" alt="ANSYS fixed support and applied force on the torque wrench" style="max-width:100%; height:auto;">
     <br>Fixed support and applied lateral force
 </div>
 
 <h3>Maximum Normal Stress</h3>
 
-<div class="image-placeholder">
+<div style="text-align: center;">
     <img src="{{ '/assets/images/Wrenchnorm2.png' | relative_url }}" alt="ANSYS maximum normal stress contour for the redesigned wrench" style="max-width:100%; height:auto;">
     <br>Maximum normal stress distribution
 </div>
 
-<div class="image-placeholder">
+<div style="text-align: center;">
     <img src="{{ '/assets/images/WrenchNormPath.png' | relative_url }}" alt="Normal stress distribution along a selected path on the wrench handle" style="max-width:100%; height:auto;">
     <br>Normal stress along the selected handle path
 </div>
@@ -385,7 +385,7 @@ ANSYS maximum normal stress: <strong>32.93 ksi</strong>
 
 <h3>Total Deformation</h3>
 
-<div class="image-placeholder">
+<div style="text-align: center;">
     <img src="{{ '/assets/images/Wrenchdef2.png' | relative_url }}" alt="ANSYS total deformation contour for the redesigned wrench" style="max-width:100%; height:auto;">
     <br>Total deformation under the rated load
 </div>

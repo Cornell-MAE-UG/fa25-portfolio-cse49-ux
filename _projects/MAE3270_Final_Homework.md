@@ -87,17 +87,17 @@ the design required changes to its material and geometry.
 <h3>Baseline CAD and ANSYS Analysis</h3>
 
 <div class="image-placeholder">
-    [INSERT BASELINE CAD MODEL IMAGE]
+    <img src="{{ '/assets/images/Wrench1.png' | relative_url }}" alt="Baseline torque wrench CAD model" style="max-width:100%; height:auto;">
     <br>Baseline torque wrench geometry
 </div>
 
 <div class="image-placeholder">
-    [INSERT BASELINE ANSYS STRESS CONTOUR]
+    <img src="{{ '/assets/images/Wrenchnorm1.png' | relative_url }}" alt="Baseline maximum normal stress contour" style="max-width:100%; height:auto;">
     <br>Baseline maximum normal stress distribution
 </div>
 
 <div class="image-placeholder">
-    [INSERT BASELINE ANSYS DEFORMATION PLOT]
+    <img src="{{ '/assets/images/Wrenchdef1.png' | relative_url }}" alt="Baseline torque wrench deformation contour" style="max-width:100%; height:auto;">
     <br>Baseline total deformation
 </div>
 
@@ -220,8 +220,8 @@ cross section and 7075-T6 aluminum.
 </div>
 
 <div class="image-placeholder">
-    [INSERT DIMENSIONED CAD VIEW]
-    <br>Key dimensions and cross-sectional geometry
+    <img src="{{ '/assets/images/Wrench2.png' | relative_url }}" alt="Final torque wrench CAD model" style="max-width:100%; height:auto;">
+    <br>Final torque wrench geometry
 </div>
 
 <h3>Analytical Method</h3>
@@ -357,15 +357,20 @@ by an equivalent lateral force:
 </div>
 
 <div class="image-placeholder">
-    [INSERT ANSYS BOUNDARY CONDITION SCREENSHOT]
+    <img src="{{ '/assets/images/WrenchForces.png' | relative_url }}" alt="ANSYS fixed support and applied force on the torque wrench" style="max-width:100%; height:auto;">
     <br>Fixed support and applied lateral force
 </div>
 
 <h3>Maximum Normal Stress</h3>
 
 <div class="image-placeholder">
-    [INSERT ANSYS MAXIMUM NORMAL STRESS CONTOUR]
+    <img src="{{ '/assets/images/Wrenchnorm2.png' | relative_url }}" alt="ANSYS maximum normal stress contour for the redesigned wrench" style="max-width:100%; height:auto;">
     <br>Maximum normal stress distribution
+</div>
+
+<div class="image-placeholder">
+    <img src="{{ '/assets/images/WrenchNormPath.png' | relative_url }}" alt="Normal stress distribution along a selected path on the wrench handle" style="max-width:100%; height:auto;">
+    <br>Normal stress along the selected handle path
 </div>
 
 <p>
@@ -375,24 +380,24 @@ connection.
 </p>
 
 <p>
-ANSYS maximum normal stress: <strong>[INSERT VALUE] ksi</strong>
+ANSYS maximum normal stress: <strong>32.93 ksi</strong>
 </p>
 
 <h3>Total Deformation</h3>
 
 <div class="image-placeholder">
-    [INSERT ANSYS TOTAL DEFORMATION CONTOUR]
+    <img src="{{ '/assets/images/Wrenchdef2.png' | relative_url }}" alt="ANSYS total deformation contour for the redesigned wrench" style="max-width:100%; height:auto;">
     <br>Total deformation under the rated load
 </div>
 
 <p>
 ANSYS maximum total deformation:
-<strong>[INSERT VALUE] in</strong>
+<strong>1.0921 in</strong>
 </p>
 
 <p>
 ANSYS load-point directional deformation:
-<strong>[INSERT VALUE] in</strong>
+<strong>1.0921 in</strong>
 </p>
 
 <h3>FEM vs. Analytical Results</h3>
@@ -406,12 +411,12 @@ ANSYS load-point directional deformation:
 <tr>
 <td>Maximum normal stress</td>
 <td>24.00 ksi</td>
-<td>[INSERT VALUE]</td>
+<td>32.93 ksi</td>
 </tr>
 <tr>
 <td>Load-point deflection</td>
 <td>1.101 in</td>
-<td>[INSERT VALUE]</td>
+<td>1.0921 in</td>
 </tr>
 </table>
 

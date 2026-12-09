@@ -3,7 +3,7 @@ layout: project
 title: "Fluid-Mechanical Discussion"
 description: "Fluid-Mechanical Discussion"
 image: /assets/images/String Trimmer.jpg
-imagealt: "Cross-section of the prototype"
+imagealt: "String Trimmer"
 technologies: []
 ---
 ## **Collaborators:** ##

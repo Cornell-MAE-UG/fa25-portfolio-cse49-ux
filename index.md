@@ -18,6 +18,11 @@ Take a look at <a href="{{ "/projects/" | relative_url }}">my projects</a> or my
 Jump directly to my <a href="{{ actuator.url | relative_url }}">{{ actuator.title }}</a> project.
 {% endif %}
 
+{% assign torque_wrench = site.projects | where: "title", "MAE3270_Torque Wrench" | first %}
+{% if torque_wrench %}
+Explore my <a href="{{ torque_wrench.url | relative_url }}">Torque Wrench Design</a> project.
+{% endif %}
+
 ## Featured Projects
 
 <div class="gallery-container">

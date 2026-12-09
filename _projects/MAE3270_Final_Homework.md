@@ -569,10 +569,3 @@ and the finite element model.
 </section>
 
 </div>
-
-<footer>
-MAE 3270 | Fall 2026 | Torque Wrench Design Project
-</footer>
-
-</body>
-</html>

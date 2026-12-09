@@ -2,8 +2,8 @@
 layout: project
 title: "MAE3270_Torque Wrench"
 description: "MAE 3270 final homework"
-image: /assets/images/Torque Wrench.png
-imagealt: "MAE3270 final homework"
+image: /assets/images/Wrench2.png
+imagealt: "CAD model of the final torque wrench design"
 technologies: []
 ---
 
